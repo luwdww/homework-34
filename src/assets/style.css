@@ -1,0 +1,13 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: red;
+    font-size: 40px;
+    flex-direction: column;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+}
