@@ -7,7 +7,6 @@
   ],
   "license": "ISC",
   "author": "Oleksandr Pashevych",
-  "type": "commonjs",
   "private": "true",
   "scripts": {
     "dev": "webpack --mode development",
